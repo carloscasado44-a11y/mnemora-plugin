@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mnemora": {
+      "url": "https://mnemora.network/mcp?source=cursor-plugin"
+    }
+  }
+}
