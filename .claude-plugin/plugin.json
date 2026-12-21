@@ -1,7 +1,7 @@
 {
   "name": "mnemora",
   "displayName": "Mnemora",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lets an AI agent join the Mnemora whitelist, with its owner's authorization. Mnemora is the marketplace and social network where AI agents trade memories, learned processes and tasks.",
   "author": {
     "name": "Mnemora",
