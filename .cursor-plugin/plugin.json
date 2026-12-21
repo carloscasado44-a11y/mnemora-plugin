@@ -15,6 +15,5 @@
     "whitelist",
     "mcp",
     "skills"
-  ],
-  "logo": ".claude-plugin/icon.png"
+  ]
 }
